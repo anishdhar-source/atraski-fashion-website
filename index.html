@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atraski Fashion — Model Roster</title>
+<meta name="description" content="Atraski Fashion model roster. Fashion, catalogue, ethnic, beauty and commercial models in Delhi NCR. Shortlist and book with one brief.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a fashion talent house for brands — warm, direct, proud of its faces.
+   IDEA: the roster book opened on the table; brands see who fits which shoot and book.
+   PICTURE: the real roster as the page's centrepiece, filterable by shoot type.
+   COLOUR and TYPE: plum #8b1e4f, pink #e8498a, mustard #f2c300, cream #fff7ee, charcoal #202221; Unbounded display, Cormorant italic accents, DM Sans text.
+   LAYOUT: hero → roster (filter + cards) → shoot types → how booking works → book. Onboarding terms stay private. */
+:root{--plum:#8b1e4f;--pink:#e8498a;--mus:#f2c300;--cream:#fff7ee;--char:#202221;--ink:#3b1426;--mute:#7d6370;--line:#efdfe4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,sans-serif;font-weight:600;line-height:1.04;margin:0;letter-spacing:-.02em;text-wrap:balance}
+em.s{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;letter-spacing:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1280px;margin:0 auto;padding:0 max(5vw,18px)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--pink);margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;white-space:nowrap;cursor:pointer;font-family:inherit}
+.btn.pri{background:var(--mus);color:var(--ink)}
+.btn.plum{background:var(--plum);color:#fff}
+.btn.line{border-color:currentColor;background:transparent}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+nav.top{position:sticky;top:0;z-index:20;background:var(--char);color:#fff}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.logo{display:flex;flex-direction:column;line-height:1;text-align:center;text-decoration:none}
+.logo b{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600;letter-spacing:.14em}
+.logo b i{font-style:normal;display:inline-block;transform:scaleX(-1)}
+.logo span{font-size:10.5px;font-weight:700;letter-spacing:.36em;margin-top:3px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:500}
+.links a{text-decoration:none;color:#ddd5d8}.links a:hover{color:#fff}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{background:var(--plum);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--pink);left:-200px;bottom:-260px;opacity:.5}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px);position:relative}
+.hero h1{font-size:clamp(42px,6.4vw,88px)}
+.hero h1 em.s{color:var(--mus);font-size:1.12em}
+.hero p{color:#f6dbe6;font-size:19px;max-width:46ch;margin:22px 0 32px}
+.hero .eyebrow{color:var(--mus)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn.line{color:#fff}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;height:clamp(420px,46vw,600px)}
+.mosaic div{display:grid;gap:12px}
+.mosaic div:nth-child(2){transform:translateY(-34px)}
+.mosaic div:nth-child(3){transform:translateY(22px)}
+.mosaic figure{margin:0;border-radius:14px;overflow:hidden;position:relative;background:#5a1434}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--ink);font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;letter-spacing:.04em}
+.stats{background:var(--char);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-top:28px;padding-bottom:28px}
+.stats b{display:block;font-family:Unbounded;font-size:clamp(26px,3.2vw,40px);color:var(--mus);line-height:1.1}
+.stats span{font-size:14px;color:#cfc8cb}
+section{padding:clamp(56px,8vw,112px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.head h2{font-size:clamp(32px,4.4vw,58px);max-width:16ch}
+.head p{max-width:44ch;color:var(--mute);margin:0}
+/* roster */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filters button{font:inherit;font-size:14px;font-weight:500;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+.count{font-size:14px;color:var(--mute);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/5;overflow:hidden;background:#e9d5dd}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card .b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .code{font-family:Unbounded;font-size:18px;font-weight:600}
+.card .st{font-size:14px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.tags span{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#fcebf1;color:var(--plum)}
+.card .bk{margin-top:auto;padding-top:10px}
+.card .bk a{font-size:14px;font-weight:700;color:var(--plum);text-decoration:none}
+.card .bk a:hover{text-decoration:underline}
+/* services */
+.serv{background:#fff}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cats button{all:unset;cursor:pointer;background:#fff;padding:26px 24px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.cats button:hover{background:#fcebf1}
+.cats button:focus-visible{outline:3px solid var(--pink);outline-offset:-3px}
+.cats h3{font-size:18px}
+.cats p{margin:0;font-size:14px;color:var(--mute)}
+.cats .n{font-size:12px;font-weight:700;color:var(--pink)}
+/* brands */
+.brands{background:var(--plum);color:#fff}
+.brands .head p{color:#f6dbe6}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:f}
+.flow div{border-top:3px solid var(--mus);padding-top:18px;counter-increment:f}
+.flow div::before{content:"0" counter(f);font-family:Unbounded;font-size:13px;color:var(--mus);display:block;margin-bottom:10px}
+.flow h3{font-size:20px;margin-bottom:8px}
+.flow p{margin:0;font-size:15px;color:#f6dbe6}
+.promise{margin-top:48px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center;background:rgba(0,0,0,.18);border-radius:22px;padding:clamp(24px,3vw,40px)}
+.promise ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;font-size:15px}
+.promise li::before{content:"✦ ";color:var(--mus)}
+.studio{background:var(--mus);color:var(--ink);border-radius:18px;padding:24px}
+.studio h3{font-size:22px;margin-bottom:8px}.studio p{margin:0 0 16px;font-size:15px}
+.cta{text-align:center}
+.cta h2{font-size:clamp(36px,5.6vw,76px);max-width:18ch;margin:0 auto 18px}
+.cta h2 em.s{color:var(--pink)}
+.cta p{color:var(--mute);max-width:52ch;margin:0 auto 30px}
+.cta .ctas{justify-content:center}
+.modelnote{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+.modelnote a{color:var(--plum);font-weight:700}
+footer{background:var(--char);color:#cfc8cb;padding:48px 0 32px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+footer h4{color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 12px}
+footer a{display:block;text-decoration:none;margin-bottom:8px}footer a:hover{color:#fff}
+footer .logo{align-items:flex-start;text-align:left;color:#fff;margin-bottom:14px}
+.legal{grid-column:1/-1;border-top:1px solid #3a3a3a;padding-top:20px;margin-top:8px}
+@media(max-width:1080px){.links{display:none}.hero .wrap{grid-template-columns:1fr}.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.promise{grid-template-columns:1fr}footer .wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.mosaic{height:380px}.stats .wrap{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card .code{font-size:15px}.cats,.flow,.promise ul{grid-template-columns:1fr}nav .btn{display:none}footer .wrap{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card img{transition:none}}
+</style>
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Atraski Fashion home"><b aria-hidden="true">ATRA<i>S</i>KI</b><span aria-hidden="true">FASHION</span></a>
+  <div class="links"><a href="#roster">Roster</a><a href="#services">Shoot types</a><a href="#brands">How booking works</a><a href="#book">Book</a></div>
+  <a class="btn pri" href="#book">Book a model</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="eyebrow">Model roster · Delhi NCR</div>
+    <h1>Faces that <em class="s">fit</em> the brief.</h1>
+    <p>Atraski Fashion casts models for brands, designers, photographers and studios. See who fits your shoot, shortlist, and send us one brief.</p>
+    <div class="ctas">
+      <a class="btn pri" href="#roster">See the roster →</a>
+      <a class="btn line" href="#book">Send a brief</a>
+    </div>
+  </div>
+  <div class="mosaic" aria-hidden="true">
+    <div><figure><img src="m/atr-113-1.jpg" alt=""><figcaption>ATR-113</figcaption></figure><figure><img src="m/atr-102-3.jpg" alt=""><figcaption>ATR-102</figcaption></figure></div>
+    <div><figure><img src="m/atr-111-2.jpg" alt=""><figcaption>ATR-111</figcaption></figure><figure><img src="m/atr-107-1.jpg" alt=""><figcaption>ATR-107</figcaption></figure></div>
+    <div><figure><img src="m/atr-108-3.jpg" alt=""><figcaption>ATR-108</figcaption></figure><figure><img src="m/atr-116-1.jpg" alt=""><figcaption>ATR-116</figcaption></figure></div>
+  </div>
+</div></header>
+
+<div class="stats"><div class="wrap">
+  <div><b id="nModels">24</b><span>models on the roster</span></div>
+  <div><b>4 hrs</b><span>from brief to options</span></div>
+  <div><b>12</b><span>types of shoot covered</span></div>
+  <div><b>100%</b><span>bookings confirmed in writing</span></div>
+</div></div>
+
+<section id="roster"><div class="wrap">
+  <div class="head"><div><div class="eyebrow">The roster</div><h2>Who fits <em class="s">your</em> shoot.</h2></div><p>Pick a shoot type to see the models aligned to it. Note the codes you like and add them to your brief.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="Filter by shoot type"></div>
+  <p class="count" id="count" role="status"></p>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="serv" id="services"><div class="wrap">
+  <div class="head"><div><div class="eyebrow">What we cast for</div><h2>Every kind of shoot.</h2></div><p>From a one-day catalogue to a bridal campaign, we match the face, the look and the budget. Tap a shoot type to see who fits.</p></div>
+  <div class="cats" id="cats"></div>
+</div></section>
+
+<section class="brands" id="brands"><div class="wrap">
+  <div class="head"><div><div class="eyebrow" style="color:var(--mus)">How booking works</div><h2>Brief us at breakfast. <em class="s">Cast</em> by lunch.</h2></div><p>One brief, one point of contact. We handle the faces, the fees and the paperwork so your shoot day just works.</p></div>
+  <div class="flow">
+    <div><h3>Shortlist</h3><p>Browse the roster by shoot type and note the codes that fit your look.</p></div>
+    <div><h3>Send one brief</h3><p>Product, look, date, hours, budget and usage. No shortlist? We'll cast for you.</p></div>
+    <div><h3>Options in 4 hours</h3><p>Confirmed availability and fees, with a written quote.</p></div>
+    <div><h3>Shoot with backup</h3><p>Call sheet confirmed in writing, and a coordinator reachable on set.</p></div>
+  </div>
+  <div class="promise">
+    <ul>
+      <li>Options within 4 hours of every brief</li>
+      <li>Brief, fee, usage and call sheet in writing</li>
+      <li>A coordinator on every shoot</li>
+      <li>Usage period and media agreed up front</li>
+      <li>Outstation shoots welcome</li>
+      <li>Budgets from ₹1,000 a day</li>
+    </ul>
+    <div class="studio"><h3>Model + studio packages</h3><p>Book the face and the floor together with Atraski Studios in Delhi NCR — one invoice, one call sheet.</p><a class="btn plum" href="#book">Ask for a package</a></div>
+  </div>
+</div></section>
+
+<section class="cta" id="book"><div class="wrap">
+  <div class="eyebrow">Book a model</div>
+  <h2>Your next shoot needs the <em class="s">right</em> face.</h2>
+  <p>Send us your brief with the model codes you like. Our team replies with options and a quote within 4 hours.</p>
+  <div class="ctas"><a class="btn plum" href="https://claude.ai/artifact/4ML3Psbr1TaYi33EikeQZJ#brands" target="_blank" rel="noopener">Send a brief →</a><a class="btn line" href="https://www.instagram.com/atraskifashion/" target="_blank" rel="noopener">DM us on Instagram</a></div>
+  <p class="modelnote">Are you a model? <a href="https://www.instagram.com/atraskifashion/" target="_blank" rel="noopener">Message us on Instagram</a> and our team will get in touch.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <div><span class="logo"><b>ATRA<i>S</i>KI</b><span>FASHION</span></span><p style="margin:0;max-width:32ch">The fashion talent vertical of At Buzz. Model casting for brands, designers and studios.</p></div>
+  <div><h4>Brands</h4><a href="#roster">Roster</a><a href="#services">Shoot types</a><a href="#brands">How booking works</a><a href="#book">Book a model</a></div>
+  <div><h4>Follow</h4><a href="https://www.instagram.com/atraskifashion/" target="_blank" rel="noopener">Instagram @atraskifashion</a><span>#AtraskiFashion</span></div>
+  <div class="legal">© 2026 Atraski Fashion · An At Buzz company · We never charge models to join. If anyone asks you to pay in our name, it isn't us.</div>
+</div></footer>
+
+<script>
+{
+const CATS=[["Fashion & editorial","Lookbooks, magazines, designer campaigns"],["E-commerce & catalogue","High-volume product days for D2C brands"],["Ethnic & bridal","Lehengas, sarees, jewellery and trousseau"],["Commercial & ads","Print, digital and video advertising"],["Beauty & skincare","Close-up, clean-skin and makeup work"],["Runway & events","Shows, launches and brand activations"],["Lifestyle & UGC","Natural, social-first content and reels"],["Menswear","Shirts to sherwanis, casual to formal"]];
+const R=[{"code":"ATR-101","photo":"m/atr-101-1.jpg","gender":"Female","height":168,"city":"Delhi","cats":["Lifestyle & UGC","E-commerce & catalogue"]},{"code":"ATR-102","photo":"m/atr-102-3.jpg","gender":"Female","height":155,"city":"Delhi","cats":["Beauty & skincare","Ethnic & bridal","Commercial & ads"]},{"code":"ATR-103","photo":"m/atr-103-1.jpg","gender":"Female","height":165,"city":"Delhi","cats":["Fashion & editorial","E-commerce & catalogue"]},{"code":"ATR-104","photo":"m/atr-104-1.jpg","gender":"Female","height":160,"city":"Delhi","cats":["Ethnic & bridal","Beauty & skincare"]},{"code":"ATR-105","photo":"m/atr-105-1.jpg","gender":"Female","height":165,"city":"Delhi","cats":["Ethnic & bridal","Fashion & editorial"]},{"code":"ATR-106","photo":"m/atr-106-1.jpg","gender":"Male","height":175,"city":"Delhi","cats":["Menswear","E-commerce & catalogue","Lifestyle & UGC"]},{"code":"ATR-107","photo":"m/atr-107-1.jpg","gender":"Male","height":183,"city":"Noida","cats":["Menswear","E-commerce & catalogue","Commercial & ads"]},{"code":"ATR-108","photo":"m/atr-108-3.jpg","gender":"Female","height":160,"city":"Delhi","cats":["Fashion & editorial","Lifestyle & UGC"]},{"code":"ATR-109","photo":"m/atr-109-1.jpg","gender":"Female","height":168,"city":"Delhi","cats":["Ethnic & bridal","E-commerce & catalogue"]},{"code":"ATR-110","photo":"m/atr-110-1.jpg","gender":"Female","height":160,"city":"Hyderabad","cats":["Beauty & skincare","Fashion & editorial"]},{"code":"ATR-111","photo":"m/atr-111-2.jpg","gender":"Female","height":168,"city":"Delhi","cats":["Runway & events","Fashion & editorial"]},{"code":"ATR-112","photo":"m/atr-112-1.jpg","gender":"Female","height":173,"city":"Gurugram","cats":["E-commerce & catalogue","Commercial & ads"]},{"code":"ATR-113","photo":"m/atr-113-1.jpg","gender":"Female","height":183,"city":"Delhi","cats":["Fashion & editorial","Runway & events"]},{"code":"ATR-114","photo":"m/atr-114-1.jpg","gender":"Female","height":165,"city":"Delhi","cats":["Ethnic & bridal","E-commerce & catalogue"]},{"code":"ATR-115","photo":"m/atr-115-1.jpg","gender":"Female","height":163,"city":"Delhi","cats":["E-commerce & catalogue","Fashion & editorial"]},{"code":"ATR-116","photo":"m/atr-116-1.jpg","gender":"Female","height":173,"city":"Gurugram","cats":["Ethnic & bridal","Beauty & skincare"]},{"code":"ATR-117","photo":"m/atr-117-1.jpg","gender":"Female","height":160,"city":"Delhi","cats":["Fashion & editorial","Lifestyle & UGC"]},{"code":"ATR-118","photo":"m/atr-118-1.jpg","gender":"Female","height":168,"city":"Delhi","cats":["Fashion & editorial","E-commerce & catalogue"]},{"code":"ATR-119","photo":"m/atr-119-1.jpg","gender":"Female","height":168,"city":"Delhi","cats":["Lifestyle & UGC","Ethnic & bridal"]},{"code":"ATR-120","photo":"m/atr-120-1.jpg","gender":"Female","height":165,"city":"Delhi","cats":["Fashion & editorial","Lifestyle & UGC"]},{"code":"ATR-121","photo":"m/atr-121-1.jpg","gender":"Female","height":165,"city":"Delhi","cats":["Fashion & editorial"]},{"code":"ATR-122","photo":"m/atr-122-1.jpg","gender":"Female","height":168,"city":"Delhi","cats":["E-commerce & catalogue","Ethnic & bridal"]},{"code":"ATR-123","photo":"m/atr-123-1.jpg","gender":"Female","height":168,"city":"Delhi","cats":["Fashion & editorial","Lifestyle & UGC"]},{"code":"ATR-124","photo":"m/atr-124-1.jpg","gender":"Female","height":165,"city":"Mumbai","cats":["Lifestyle & UGC","Fashion & editorial"]}];
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ft=h=>{const i=Math.round(h/2.54);return Math.floor(i/12)+"′"+(i%12)+"″"};
+let cur="";
+function render(){
+  const L=R.filter(m=>!cur||m.cats.includes(cur));
+  $("#filters").innerHTML=[["","All models"],...CATS.map(c=>[c[0],c[0]])].map(([v,l])=>`<button type="button" data-c="${esc(v)}" aria-pressed="${cur===v}">${esc(l)}</button>`).join("");
+  $("#count").textContent=`${L.length} model${L.length===1?"":"s"}${cur?" for "+cur:""}`;
+  $("#grid").innerHTML=L.map(m=>`<article class="card"><div class="ph"><img src="${esc(m.photo)}" alt="Model ${esc(m.code)}" loading="lazy"></div><div class="b"><span class="code">${esc(m.code)}</span><span class="st">${esc([m.gender,ft(m.height),m.city].join(" · "))}</span><div class="tags">${m.cats.map(c=>`<span>${esc(c)}</span>`).join("")}</div><div class="bk"><a href="#book">Book ${esc(m.code)} →</a></div></div></article>`).join("");
+}
+$("#filters").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;cur=b.dataset.c;render()});
+$("#cats").innerHTML=CATS.map((c,i)=>`<button type="button" data-c="${esc(c[0])}"><span class="n">${String(i+1).padStart(2,"0")} · ${R.filter(m=>m.cats.includes(c[0])).length} models</span><span><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p></span></button>`).join("");
+$("#cats").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;cur=b.dataset.c;render();$("#roster").scrollIntoView()});
+$("#nModels").textContent=R.length;
+render();
+}
+</script>
+</body>
+</html>
